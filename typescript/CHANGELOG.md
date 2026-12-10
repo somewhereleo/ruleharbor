@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.1
+
+- Added links to the public source repository, documentation, and issue tracker.
+
 ## 0.10.0
 
 - Renamed the package from `valira` to `ruleharbor`. Update installation commands and imports.

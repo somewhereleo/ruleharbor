@@ -3,7 +3,9 @@
 > Previously published as `valira`. Install `ruleharbor` and update your imports to `ruleharbor`.
 > The validation APIs and result formats are unchanged.
 
-Typed validation for request parameters, form values, and JSON inputs. The package has zero runtime dependencies and supports Node.js 20 or later on Node.js.
+Typed validation for request parameters, form values, and JSON inputs. The package has zero runtime dependencies and supports Node.js 20 or later.
+
+Browse the [source code on GitHub](https://github.com/somewhereleo/ruleharbor) or report a bug in [GitHub Issues](https://github.com/somewhereleo/ruleharbor/issues).
 
 ## Install
 

@@ -5,6 +5,8 @@
 
 Compose input rules for requests, forms, and application data. The package supports Python 3.10 or later and has zero runtime dependencies.
 
+Browse the [source code on GitHub](https://github.com/somewhereleo/ruleharbor) or report a bug in [GitHub Issues](https://github.com/somewhereleo/ruleharbor/issues).
+
 ```sh
 python -m pip install ruleharbor
 ```

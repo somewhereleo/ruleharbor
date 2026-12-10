@@ -4,13 +4,18 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ruleharbor"
-version = "0.10.0"
+version = "0.10.1"
 description = "Typed validation for Python application data, requests, and forms"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
 dependencies = []
+
+[project.urls]
+Repository = "https://github.com/somewhereleo/ruleharbor"
+Documentation = "https://github.com/somewhereleo/ruleharbor/tree/main/python#readme"
+Issues = "https://github.com/somewhereleo/ruleharbor/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

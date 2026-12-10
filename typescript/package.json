@@ -1,6 +1,6 @@
 {
   "name": "ruleharbor",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "description": "Typed input validation for requests, forms, and application data",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -38,5 +38,14 @@
     "tsup": "^8.5.0",
     "typescript": "^5.8.3",
     "vitest": "^3.2.4"
+  },
+  "homepage": "https://github.com/somewhereleo/ruleharbor/tree/main/typescript#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/somewhereleo/ruleharbor.git",
+    "directory": "typescript"
+  },
+  "bugs": {
+    "url": "https://github.com/somewhereleo/ruleharbor/issues"
   }
 }
